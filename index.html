@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Primeiro Site</title>
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+</head>
+
+<body>
+    <br>
+    <br>
+    <div id="formulario1" style="text-align: center;">
+        <form action="/enviar" method="POST">
+            <!-- Texto -->
+            <label for="nome" style="color: red">Nome:</label>
+            <input type="text" placeholder="Nome">
+
+            <br>
+            <br>
+            <!-- Email -->
+            <label for="email">Email:</label>
+            <input type="email" required>
+
+            <br>
+            <br>
+            <!-- Senha -->
+            <label for="password">Senha:</label>
+            <input type="password">
+
+            <br>
+            <br>
+            <!-- Checkbox -->
+            <input type="checkbox"> Aceito
+
+            <br>
+            <br>
+            <!-- Botão -->
+            <input type="submit" value="Enviar" style="border-radius: 5px">
+
+        </form>
+	
+	<br>
+        <br>
+
+	<form>	
+  	    <label>Email: <input type="email" placeholder="exemplo@email.com" required></label>
+	    <br>
+  	    <label>Idade: <input type="number" min="0" max="120"></label>
+	    <br>
+  	    <label>Cor favorita: <input type="color" value="#fb923c"></label>
+  	    <label>Data: <input type="date"></label>
+  	    <button type="submit">Enviar</button>
+	</form>
+
+	
+    </div>
+    <hr>
+
+    <!-- O conteúdo visível do site vai aqui -->
+    <h1>Olá, Mundo!</h1>
+
+
+
+    <!-- Link para outro site (abre em nova aba) -->
+    <a href="https://google.com" target="_blank">Acessar o Google</a>
+
+
+    <!-- Link interno (âncora para uma seção na mesma página) -->
+    <a href="#sec-8">Ir para Formulários</a>
+
+    <!-- Link de e-mail -->
+    <a href="mailto:contato@exemplo.com">Me envie um e-mail</a>
+
+
+
+    <br>
+    <!-- Imagem Simples (O atributo alt é OBRIGATÓRIO para acessibilidade) -->
+    <img src="https://picsum.photos/400/200" alt="Paisagem aleatória" width="400">
+
+
+
+    <br>
+    <!-- Áudio Nativo com controles -->
+    <audio controls>
+        <source src="musica.mp3" type="audio/mpeg">
+        Seu navegador não suporta áudio.
+    </audio>
+
+    <br>
+    <!-- Vídeo Nativo -->
+    <video width="400" controls>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    </video>
+	
+    <br>
+    <iframe 
+	width="400" 
+	src="https://www.youtube.com/embed/LR1DD1UpYBQ?list=RDLR1DD1UpYBQ" 
+	title="As Mais Tocadas 2026, Hinos Evangélicos Mais Tocados, Melhores Louvores De Todos Os Tempos, Adoração" 
+	frameborder="0" 
+	allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+	referrerpolicy="strict-origin-when-cross-origin" 
+	allowfullscreen>
+   </iframe>
+
+</body>
+
+</html>
